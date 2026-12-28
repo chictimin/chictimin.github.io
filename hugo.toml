@@ -131,15 +131,15 @@ enableRobotsTXT = true
     avatar = "images/avatar2.png"
     summary = "까짓거 프론트엔드 개발에서 AI 엔지니어링까지 해봅시다"
     location = "Korea"
-    focus = "Cloude로 이것저것 손발 맞춰보는 중"
+    focus = "Claude와 전시 오디오가이드 앱 murmir를 만드는 중"
     available = true
-    availableLabel = "Available for work"
+    availableLabel = "Building murmir"
 
     nowLabel = "Quick Facts"
     nowIntro = "Right now I'm mainly:"
     now = [
       "Hugo로 블로그 운영해보는 중",
-      "AI랑 같이 일해보려고 공부 중",
+      "AI 에이전트들과 팀처럼 일해보는 중",
       "게임 좋아"
     ]
 
