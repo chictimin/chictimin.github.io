@@ -157,6 +157,8 @@ humanize-korean이 있는데 왜 또 만드나 싶을 수 있다. 지금도 블�
 
 그래도 이제는 거슬리는 말이 나오면 한마디 하고 끝나지 않는다. 그 말이 목록에 들어가고 다음 글부터 걸린다. 혹시 여러분의 에이전트도 버튼을 `단추`라고 부르고 있다면 알려줬으면 좋겠다. 거슬리는 말이 모일수록 목록도 쓸 만해지니까!
 
+이 글에서 만든 스킬은 [redpencil](https://github.com/chictimin/redpencil)이라는 이름으로 공개했다.
+
 ## 참고 자료
 
 - [humanize-korean v2.5.0 릴리스 노트](https://github.com/epoko77-ai/im-not-ai/releases/tag/v2.5.0)
